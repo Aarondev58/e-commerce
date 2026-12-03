@@ -489,26 +489,50 @@ header{
       .footer__link:hover::after{
         width: 76%;
       }
+      
 
-      /* 
-      media queries
+      /*
+        media queries
       
       */
 
+      /* responsiveness tablets */
+      
+        @media(max-width: 768px){
+          h1{
+            font-size: 40px;
+          }
+          h2{
+            font-size: 26px;
+          }
+          button{
+            font-size: 18px;
+          }
+          .header__decription{
+            padding: 0 24px;
+          }
+          .book{
+            width: 50%;
+          }
+        }
 
-
-      /* 
+      /*  
         responsiveness phones
       
       */
 
-        @media(max-width: 550px){
+        @media(max-width: 550px){}
         .nav__links {
           display: none;
         } 
         .btn__menu{
           display: block;
-        }  
+        }
+        .highlight{
+          width: 100%;  
+        }
+        .highlight:not(:last-child){
+          margin-bottom: 24px;
         }
 
         
